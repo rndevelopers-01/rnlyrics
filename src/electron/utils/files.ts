@@ -380,7 +380,7 @@ export function getDefaultDataFolderRoot() {
     const documentsPath = getMediaFolderPath("documents")
     if (!documentsPath) return appDataPath
 
-    const appFolderName = "FreeShow"
+    const appFolderName = "RN Lyrics"
     const fullPath = path.join(documentsPath, appFolderName)
 
     try {

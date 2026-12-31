@@ -25,7 +25,8 @@
 <div style="text-align: center;">
     <div class="logo">
         <img style="height: 35px;" src="./import-logos/freeshow.webp" alt="FreeShow-logo" draggable={false} />
-        <h1 style="color: var(--text);font-size: 1.7em;">FreeShow</h1>
+        <h1 style="color: var(--text);font-size: 1.7em;">RN Lyrics</h1>
+        <p>RN Developers: Rhuan e Nicolas. Baseado no FreeShow (ChurchApps), GPL-3.0.</p>
     </div>
 
     <p style="font-size: 0.8em;margin-top: 2px;">

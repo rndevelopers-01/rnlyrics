@@ -25,10 +25,7 @@ function setLanguage(locale = "", init = false) {
     if (!locale) {
         // locale = getLocaleFromHostname(/^(.*?)\./) || getLocaleFromPathname(/^\/(.*?)\//) || getLocaleFromNavigator() || getLocaleFromHash('lang') || 'en';
         // locale = window.navigator.userLanguage || window.navigator.language || 'en';
-        locale = window.navigator.language
-        Object.keys(replace).forEach((key) => {
-            if (replace[key].includes(locale)) locale = key
-        })
+        locale = "pt_BR" // RN Lyrics: português por padrão
     }
 
     if (!replace[locale]) locale = "en"

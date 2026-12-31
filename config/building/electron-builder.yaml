@@ -3,6 +3,7 @@ productName: RN Lyrics
 artifactName: RN-Lyrics-${version}-${arch}.${ext}
 electronLanguages:
     - en-US
+    - pt-BR
 
 files:
     - build/electron/**
