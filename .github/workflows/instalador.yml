@@ -1,0 +1,14 @@
+name: Instalador RN Lyrics
+on: workflow_dispatch
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci
+      - run: npm run build
+      - run: npx electron-builder --config config/building/electron-builder.yaml --win --publish never
+      - uses: actions/upload-artifact@v4
+        with: { name: RN-Lyrics-Windows, path: "dist/*.exe" }
